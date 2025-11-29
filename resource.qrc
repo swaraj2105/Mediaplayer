@@ -1,0 +1,27 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/back.png</file>
+        <file>icon/next.png</file>
+        <file>icon/pause.png</file>
+        <file>icon/mute.png</file>
+        <file>icon/speaker-filled-audio-tool.png</file>
+        <file>icon/shuffle.png</file>
+        <file>icon/600x600bf-60.png</file>
+        <file>icon/download.png</file>
+        <file>icon/images.png</file>
+        <file>icon/playlist.png</file>
+        <file>icon/heart.png</file>
+        <file>icon/rush.png</file>
+        <file>icon/play.png</file>
+        <file>icon/loop.png</file>
+        <file>icon/volume-mute.png</file>
+        <file>icon/heart (1).png</file>
+        <file>icon/shuffle-on.png</file>
+        <file>icon/loop-all.png</file>
+        <file>icon/loop-one.png</file>
+        <file>icon/speed-1_5x.png</file>
+        <file>icon/speed-1x.png</file>
+        <file>icon/speed-2x.png</file>
+        <file>icon/default_album.png</file>
+    </qresource>
+</RCC>

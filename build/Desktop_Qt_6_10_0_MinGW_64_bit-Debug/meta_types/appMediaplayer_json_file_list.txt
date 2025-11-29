@@ -1,0 +1,4 @@
+D:/qt/Mediaplayer/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/appMediaplayer_autogen/include/../EWIEGA46WW/moc_mediacontroller.cpp.json
+D:/qt/Mediaplayer/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/appMediaplayer_autogen/include/../EWIEGA46WW/moc_metadatamanagement.cpp.json
+D:/qt/Mediaplayer/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/appMediaplayer_autogen/include/../EWIEGA46WW/moc_playlistmanager.cpp.json
+D:/qt/Mediaplayer/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/appMediaplayer_autogen/include/../EWIEGA46WW/moc_playlistmodel.cpp.json

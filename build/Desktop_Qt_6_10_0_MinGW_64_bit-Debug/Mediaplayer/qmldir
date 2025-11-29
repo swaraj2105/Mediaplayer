@@ -1,0 +1,8 @@
+module Mediaplayer
+typeinfo appMediaplayer.qmltypes
+prefer :/qt/qml/Mediaplayer/
+Main 1.0 Main.qml
+PlayerControl 1.0 PlayerControl.qml
+MediaData 1.0 MediaData.qml
+depends QtQuick
+

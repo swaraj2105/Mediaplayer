@@ -1,0 +1,14 @@
+--bare
+-I
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug
+-I
+C:/Qt/6.9.3/mingw_64/qml
+--resource
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/qmake_Mediaplayer.qrc
+--resource
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/appMediaplayer_raw_qml_0.qrc
+D:/qt/Mediaplayer/Main.qml
+D:/qt/Mediaplayer/playerControl.qml
+D:/qt/Mediaplayer/MediaData.qml
+--json
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/appMediaplayer_qmllint.json

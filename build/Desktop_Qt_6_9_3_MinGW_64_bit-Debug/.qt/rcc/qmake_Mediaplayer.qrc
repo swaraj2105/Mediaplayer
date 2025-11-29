@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Mediaplayer">
+    <file alias="qmldir">D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Mediaplayer/qmldir</file>
+  </qresource>
+</RCC>
+

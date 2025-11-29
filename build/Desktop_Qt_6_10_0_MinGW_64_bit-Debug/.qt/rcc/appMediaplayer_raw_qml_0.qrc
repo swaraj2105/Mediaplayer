@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qt/qml/Mediaplayer/">
+    <file alias="Main.qml">D:/qt/Mediaplayer/Main.qml</file>
+    <file alias="PlayerControl.qml">D:/qt/Mediaplayer/PlayerControl.qml</file>
+    <file alias="MediaData.qml">D:/qt/Mediaplayer/MediaData.qml</file>
+  </qresource>
+</RCC>
+

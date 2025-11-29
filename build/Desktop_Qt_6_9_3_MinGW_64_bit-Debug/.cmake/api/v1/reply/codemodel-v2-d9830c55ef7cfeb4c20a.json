@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-a11b6504d0a2837a1f5c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Mediaplayer",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-933b6c7d6d82fcb0d358.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-99eb57b4daaf087a540c.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-e7dcacd1f75d7cd9641e.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-afd5e3a987872a3ee6f1.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-e52080ec97deb8f63e9e.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer-Debug-c7ca934778bcbc37af89.json",
+					"name" : "appMediaplayer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_autogen-Debug-2fe39c4f10bc32e3eb01.json",
+					"name" : "appMediaplayer_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_autogen_timestamp_deps-Debug-4b9ecb35faa33182ffbd.json",
+					"name" : "appMediaplayer_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_copy_qml-Debug-636d9c34b35911d02997.json",
+					"name" : "appMediaplayer_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_copy_res-Debug-ca429351f12de20f6e0f.json",
+					"name" : "appMediaplayer_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_qmlimportscan-Debug-c8fca0f93d6dd6ad4145.json",
+					"name" : "appMediaplayer_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_qmllint-Debug-283aa1f5284a93a45d2e.json",
+					"name" : "appMediaplayer_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_qmllint_json-Debug-f250a716510c4d0e91b0.json",
+					"name" : "appMediaplayer_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_qmllint_module-Debug-4cbda8620a246753ae49.json",
+					"name" : "appMediaplayer_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appMediaplayer_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appMediaplayer_qmltyperegistration-Debug-466df0f7bf309ee4a9ed.json",
+					"name" : "appMediaplayer_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appMediaplayer_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appMediaplayer_aotstats_target-Debug-28d039be14f117cedf9e.json",
+					"name" : "module_appMediaplayer_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug",
+		"source" : "D:/qt/Mediaplayer"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

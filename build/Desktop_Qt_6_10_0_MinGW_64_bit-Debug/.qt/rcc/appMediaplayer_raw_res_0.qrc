@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Mediaplayer/">
+    <file alias="resource.qrc">D:/qt/Mediaplayer/resource.qrc</file>
+  </qresource>
+</RCC>
+

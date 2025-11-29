@@ -1,0 +1,14 @@
+-rootPath
+D:/qt/Mediaplayer
+-cmake-output
+-output-file
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/qml_imports/appMediaplayer_conf.cmake
+-importPath
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Mediaplayer
+-importPath
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.9.3/mingw_64/qml
+-qrcFiles
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/qmake_Mediaplayer.qrc
+D:/qt/Mediaplayer/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/appMediaplayer_raw_qml_0.qrc

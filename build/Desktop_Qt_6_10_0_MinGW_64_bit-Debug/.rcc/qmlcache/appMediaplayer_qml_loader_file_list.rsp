@@ -1,0 +1,9 @@
+--resource
+D:/qt/Mediaplayer/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/qmake_Mediaplayer.qrc
+--resource
+D:/qt/Mediaplayer/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/appMediaplayer_raw_qml_0.qrc
+--resource
+D:/qt/Mediaplayer/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/.qt/rcc/appMediaplayer_raw_res_0.qrc
+/qt/qml/Mediaplayer/Main.qml
+/qt/qml/Mediaplayer/PlayerControl.qml
+/qt/qml/Mediaplayer/MediaData.qml
